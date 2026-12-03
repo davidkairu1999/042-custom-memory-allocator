@@ -1,0 +1,9 @@
+$ make demo
+build/arena-demo --demo
+arena-demo: backing=352 alignment=8 header=24
+full: requested=256 reserved=256 free=0 blocks=0 largest=0 invariant=ok
+fragmented: requested=128 reserved=128 free=128 blocks=2 largest=64 invariant=ok
+request=72 with separated holes: refused
+coalesced: requested=64 reserved=64 free=240 blocks=1 largest=240 invariant=ok
+same request after coalescing: allocated
+recovered: requested=0 reserved=0 free=328 blocks=1 largest=328 invariant=ok
